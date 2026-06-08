@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Monthsary My Love! ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <ul class="heart-bg" id="heartBg"></ul>
+
+    <div class="calculator-container">
+        <div class="heart-icon">❤️</div>
+        <h2>Unlock My Heart</h2>
+        <p class="clue">Clue: Our Monthsary</p>
+        
+        <div class="calc-screen" id="calcDisplay">00-00-0000</div>
+
+        <div class="calc-grid">
+            <button class="btn" onclick="pressNum('7')">7</button>
+            <button class="btn" onclick="pressNum('8')">8</button>
+            <button class="btn" onclick="pressNum('9')">9</button>
+            
+            <button class="btn" onclick="pressNum('4')">4</button>
+            <button class="btn" onclick="pressNum('5')">5</button>
+            <button class="btn" onclick="pressNum('6')">6</button>
+            
+            <button class="btn" onclick="pressNum('1')">1</button>
+            <button class="btn" onclick="pressNum('2')">2</button>
+            <button class="btn" onclick="pressNum('3')">3</button>
+            
+            <button class="btn clear-btn" onclick="clearDisplay()">C</button>
+            <button class="btn" onclick="pressNum('0')">0</button>
+            <button class="btn delete-btn" onclick="deleteLast()">⌫</button>
+            
+            <button class="enter-btn" onclick="checkDate()">Enter</button>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="errorModal">
+        <div class="modal">
+            <p>❌ Wrong monthsary, try again love! 🥺</p>
+            <button class="try-again-btn" onclick="closeModal()">Try Again</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
